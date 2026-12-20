@@ -1,7 +1,10 @@
-# Emanflow Meeting Room
+<h1 align="center">Emanflow Meeting Room</h1>
 
-A Zoom-style meeting room page for Emanflow Digital's specialist team.
-Four characters sit in tiles, each with their own name, role, picture and voice:
+<p align="center"><strong>A Zoom-style AI team meeting room in a single HTML file — four specialist characters, each with their own name, role, picture and voice, speaking one by one with captions.</strong></p>
+
+<p align="center">Multi-agent meeting UI · Virtual team meeting · AI characters with voice · No API key · Works offline</p>
+
+Four characters sit in tiles, like a video call:
 
 - **Mahnoor** — Chair
 - **Zara** — Researcher
@@ -10,7 +13,19 @@ Four characters sit in tiles, each with their own name, role, picture and voice:
 
 Press **"Meeting Chalayein"** and they speak one by one. The speaking
 character's tile lights up with an equalizer animation, and Roman Urdu
-captions show what is being said.
+captions show exactly what is being said. A side panel shows the meeting
+topic, elapsed/remaining time for the 5-minute meeting, and the decision.
+
+## Features
+
+- Four character tiles with names, roles and speaking highlight
+- Pre-recorded voice for every character, matched to their own name/role
+- Roman Urdu captions synced with the speaking character
+- Glassmorphism design over a flower background, water-ripple click effect
+- Audio preloads first, so playback does not cut on slow networks
+- Single file: audio and images embedded, works offline after download
+- No build step, no server, no database, no API key
+- Mobile-friendly, plain HTML/CSS/JavaScript, easy to read and edit
 
 ## Honest note
 
@@ -22,9 +37,6 @@ Nobody is talking live, and the characters do not answer questions.
 
 Open `index.html` in any browser. That is all.
 
-- No build step, no server, no API key needed.
-- The audio and images are embedded inside `index.html`, so the single
-  file works on its own, even offline after download.
 - To put it online, upload `index.html` to any static hosting
   (for example Vercel, Netlify or GitHub Pages).
 
@@ -48,9 +60,11 @@ Plain HTML, CSS and JavaScript in one file, kept easy to read and edit:
 A live version where characters answer in real time would need extra
 services: a speech-to-text service, an AI model API, and a text-to-speech
 API for four different voices. Those need API keys and cost money per use.
-The current prepared-playback version needs none of that.
+The current prepared-playback version needs none of that. Any future API
+key must stay server-side, never in browser code or a public repo.
 
 ---
 
-Emanflow Digital — Website Development, WhatsApp AI Agents, Social Media
-Marketing. Jhelum, Pakistan. Follow @CodeWithSyed786.
+Built by **Syed Eman (CodeWithSyed786)** — Emanflow Digital: Website
+Development, WhatsApp AI Agents, Social Media Marketing. Jhelum, Pakistan.
+Portfolio: https://codewithsyed786-official.vercel.app
